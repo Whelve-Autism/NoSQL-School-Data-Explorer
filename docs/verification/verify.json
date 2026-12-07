@@ -1,0 +1,33 @@
+{
+  "sourceRowsVerified": {
+    "Students": 24,
+    "Courses": 8,
+    "Enrollments": 96,
+    "Grades": 108
+  },
+  "matchingQueryCases": 248,
+  "indexExperiment": {
+    "documents": 12000,
+    "filter": {
+      "courseId": 17
+    },
+    "before": {
+      "stages": [
+        "COLLSCAN"
+      ],
+      "returned": 40,
+      "docsExamined": 12000,
+      "keysExamined": 0
+    },
+    "after": {
+      "stages": [
+        "FETCH",
+        "IXSCAN"
+      ],
+      "returned": 40,
+      "docsExamined": 40,
+      "keysExamined": 40
+    },
+    "index": "by_course_student"
+  }
+}

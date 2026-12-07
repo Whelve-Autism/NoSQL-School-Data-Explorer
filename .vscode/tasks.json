@@ -1,0 +1,26 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "School Explorer: Start",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/bin/python",
+      "args": ["run.py", "serve"],
+      "problemMatcher": []
+    },
+    {
+      "label": "School Explorer: Verify migration",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/bin/python",
+      "args": ["run.py", "verify"],
+      "problemMatcher": []
+    },
+    {
+      "label": "School Explorer: Run pending-grades query in mongosh",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/bin/python",
+      "args": ["run.py", "shell", "--query", "pending_grades", "--id", "201", "--print-query"],
+      "problemMatcher": []
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#19392d">
+  <title>School Data Explorer</title>
+  <link rel="icon" href="/assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="stylesheet" href="/assets/winter.css">
+  <script type="module" src="/assets/app.js"></script>
+  <script type="module" src="/assets/winter.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="layout">
+    <aside class="sidebar">
+      <a class="brand" href="#overview" aria-label="School Data Explorer home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>School Data<span class="brand-secondary">Explorer</span></span>
+      </a>
+      <nav class="nav" aria-label="Workspace">
+        <a href="#overview" data-route="overview"><span class="nav-icon overview-icon" aria-hidden="true"></span>Overview</a>
+        <a href="#students" data-route="students"><span class="nav-icon students-icon" aria-hidden="true"></span>Students</a>
+        <a href="#courses" data-route="courses"><span class="nav-icon courses-icon" aria-hidden="true"></span>Courses</a>
+        <a href="#model" data-route="model"><span class="nav-icon model-icon" aria-hidden="true"></span>Model lab</a>
+      </nav>
+      <div class="sidebar-winter" aria-hidden="true">
+        <div class="sleigh-stage" data-running="false">
+          <div class="sleigh-track">
+            <img class="sleigh-sprite" src="/assets/santa-sleigh.webp" alt="" width="560" height="224">
+          </div>
+        </div>
+      </div>
+      <div class="sidebar-footer">
+        <a href="/docs" target="_blank" rel="noopener">API explorer <span class="open-mark" aria-hidden="true">↗</span></a>
+        <span class="dataset-label"><span class="status-dot" aria-hidden="true"></span>Synthetic dataset</span>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="breadcrumbs"><span>Workspace</span><span aria-hidden="true">/</span><span id="breadcrumb">Overview</span></div>
+        <div class="topbar-actions">
+          <button class="snow-toggle" type="button" data-snow-toggle aria-label="Winter effects" hidden>
+            <span aria-hidden="true">❄&#xfe0e;</span>
+          </button>
+          <a class="button button-primary top-button" href="#ask"><span class="spark" aria-hidden="true">✦</span> Ask a question</a>
+        </div>
+      </header>
+      <main id="main" class="content" tabindex="-1" aria-busy="true">
+        <div class="loading" role="status">Connecting to MongoDB…</div>
+      </main>
+    </div>
+  </div>
+  <dialog id="detail-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-top">
+      <h2 id="dialog-title"></h2>
+      <form method="dialog"><button type="submit" class="icon-button" aria-label="Close dialog">×</button></form>
+    </div>
+    <div id="dialog-content" class="dialog-content"></div>
+  </dialog>
+  <div class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

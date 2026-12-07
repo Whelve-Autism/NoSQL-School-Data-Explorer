@@ -1,0 +1,18 @@
+{
+  "python": "3.14.6",
+  "packages": {
+    "fastapi": "0.165.0",
+    "pydantic": "2.14.4",
+    "pymongo": "4.20.1",
+    "uvicorn": "0.54.0",
+    "httpx": "0.28.1"
+  },
+  "verifiedOn": "2026-12-07",
+  "platform": "Apple Silicon macOS",
+  "mongodb": "9.0.8",
+  "execution": "Clean source copy with an explicitly configured MongoDB executable and an existing Python environment matching the pinned dependencies.",
+  "commands": [
+    "python run.py verify",
+    "python -m unittest discover -s tests -v"
+  ]
+}

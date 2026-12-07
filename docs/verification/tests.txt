@@ -1,0 +1,13 @@
+test_english_queries_and_ambiguous_students (test_school.SchoolIntegration.test_english_queries_and_ambiguous_students) ... ok
+test_export_and_query_evidence_match_filtered_results (test_school.SchoolIntegration.test_export_and_query_evidence_match_filtered_results) ... ok
+test_fixture_counts_and_index_measurement (test_school.SchoolIntegration.test_fixture_counts_and_index_measurement) ... ok
+test_frontend_write_is_atomic_and_retries_are_idempotent (test_school.SchoolIntegration.test_frontend_write_is_atomic_and_retries_are_idempotent) ... ok
+test_invalid_grades_and_duplicate_array_ids_are_rejected (test_school.SchoolIntegration.test_invalid_grades_and_duplicate_array_ids_are_rejected) ... ok
+test_optional_provider_and_fallback (test_school.SchoolIntegration.test_optional_provider_and_fallback) ... ok
+test_repeated_enrollment_grades_have_separate_ids (test_school.SchoolIntegration.test_repeated_enrollment_grades_have_separate_ids) ... ok
+test_roster_distinguishes_repeat_and_handles_empty_course (test_school.SchoolIntegration.test_roster_distinguishes_repeat_and_handles_empty_course) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.313s
+
+OK
